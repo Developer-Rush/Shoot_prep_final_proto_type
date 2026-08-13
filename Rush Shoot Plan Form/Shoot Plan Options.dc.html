@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet data-dc-atomics>
+<meta name="design_doc_mode" content="canvas">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+  body{margin:0;background:#e9e7e2;font-family:system-ui,-apple-system,sans-serif;color:#0e0e0e}
+  a{color:#0e0e0e}
+  a:hover{color:#ff615f}
+  .disp{font-family:"Barlow Condensed",sans-serif;font-weight:800;text-transform:uppercase;letter-spacing:.02em}
+  .dv-turn{padding:40px 44px 32px;border-bottom:1px solid rgba(0,0,0,.08);scroll-margin-top:16px}
+  .dv-thd{display:flex;align-items:baseline;gap:10px;margin:0 0 20px}
+  .dv-tid{font:600 10px ui-monospace,Menlo,monospace;padding:3px 7px;background:#0e0e0e;color:#fff;border-radius:4px;text-decoration:none}
+  .dv-tname{font:600 13px/1.2 system-ui,sans-serif;color:#1a1a1a}
+  .dv-opts{display:flex;flex-wrap:wrap;gap:28px;align-items:flex-start}
+  .dv-opt{flex:none;display:flex;flex-direction:column;gap:9px;scroll-margin-top:16px}
+  .dv-oid{font:600 10.5px ui-monospace,Menlo,monospace;padding:3px 7px;background:rgba(0,0,0,.08);color:#1a1a1a;border-radius:5px;text-decoration:none}
+  .dv-olabel{display:flex;align-items:baseline;gap:8px;font:400 11px/1.3 system-ui,sans-serif;color:rgba(0,0,0,.55)}
+  .dv-card{max-width:100%;background:#fff;border:1px solid rgba(0,0,0,.1);border-radius:4px;box-shadow:0 1px 3px rgba(0,0,0,.08);overflow:hidden}
+  .dv-opt:target .dv-oid{background:#2a78d6;color:#fff}
+  .dv-next{margin:22px 0 0;font:12px/1.5 system-ui,sans-serif;color:rgba(0,0,0,.5)}
+  .badge{display:inline-flex;align-items:center;gap:5px;font:600 11px system-ui;padding:4px 9px;border-radius:3px;text-transform:uppercase;letter-spacing:.03em}
+  .avatar{width:26px;height:26px;border-radius:50%;background:#0e0e0e;color:#f3f2ef;font:600 11px system-ui;display:flex;align-items:center;justify-content:center;flex:none}
+</style>
+</helmet>
+
+<section class="dv-turn" id="t1">
+<div class="dv-thd"><a class="dv-tid" href="#t1">1</a><span class="dv-tname">Dashboard + form-shell layout directions</span></div>
+<div class="dv-opts">
+
+<div class="dv-opt" id="1a">
+<div class="dv-olabel"><a class="dv-oid" href="#1a">1a</a>Card dashboard · 3-col form shell with summary rail</div>
+<div class="dv-card" style="width:1240px">
+
+  <div style="background:#0e0e0e;padding:18px 32px;display:flex;align-items:center;gap:24px">
+    <div class="disp" style="color:#f3f2ef;font-size:16px;letter-spacing:.12em">RUSH REPUBLIC</div>
+    <div style="width:1px;height:20px;background:#f3f2ef1a"></div>
+    <div style="color:#f3f2ef;font-size:19px;font-weight:600;flex:1">Shoot Plans</div>
+    <div style="background:#1d1d1f;border-radius:6px;padding:9px 14px;color:#f3f2ef99;font-size:13px;width:220px">Search shoot plans…</div>
+    <div style="background:#f3f2ef;color:#0e0e0e;border-radius:6px;padding:9px 16px;font-size:13px;font-weight:600;white-space:nowrap">+ New Shoot Plan</div>
+  </div>
+
+  <div style="background:#f7f7f5;padding:14px 32px;display:flex;gap:26px;border-bottom:1px solid rgba(0,0,0,.08)">
+    <span style="font-size:13px;font-weight:700;border-bottom:2px solid #0e0e0e;padding-bottom:12px">All <span style="color:rgba(0,0,0,.4);font-weight:500">12</span></span>
+    <span style="font-size:13px;color:rgba(0,0,0,.55)">Draft <span style="color:rgba(0,0,0,.35)">4</span></span>
+    <span style="font-size:13px;color:rgba(0,0,0,.55)">Internal Review <span style="color:rgba(0,0,0,.35)">2</span></span>
+    <span style="font-size:13px;color:rgba(0,0,0,.55)">Client Review <span style="color:rgba(0,0,0,.35)">2</span></span>
+    <span style="font-size:13px;color:rgba(0,0,0,.55)">Approved <span style="color:rgba(0,0,0,.35)">3</span></span>
+    <span style="font-size:13px;color:rgba(0,0,0,.55)">Shoot Completed <span style="color:rgba(0,0,0,.35)">1</span></span>
+    <span style="font-size:13px;color:rgba(0,0,0,.55)">Archived <span style="color:rgba(0,0,0,.35)">0</span></span>
+  </div>
+
+  <div style="background:#f7f7f5;padding:24px 32px;display:grid;grid-template-columns:1fr 1fr;gap:18px">
+
+    <div style="background:#fff;border:1px solid rgba(0,0,0,.08);border-radius:6px;padding:18px">
+      <div style="display:flex;justify-content:space-between;align-items:flex-start"><div><div style="font-size:11px;color:rgba(0,0,0,.5);text-transform:uppercase;letter-spacing:.04em;font-weight:600">Indriya Realtors</div><div style="font-size:17px;font-weight:700;margin-top:2px">Monsoon Campaign Reel</div></div><span class="badge" style="background:#f2f2f0;color:#5a5a58">● Draft</span></div>
+      <div style="font-size:13px;color:rgba(0,0,0,.55);margin-top:10px">16 Jun 2026 · 10:00 AM–4:00 PM</div>
+      <div style="display:flex;align-items:center;gap:8px;margin-top:14px"><div class="avatar">A</div><span style="font-size:12px;color:rgba(0,0,0,.5)">Ananth · updated 2h ago</span></div>
+      <div style="margin-top:14px"><div style="display:flex;justify-content:space-between;font-size:11px;color:rgba(0,0,0,.5);margin-bottom:4px"><span>Completion</span><span>62%</span></div><div style="height:5px;background:#eee;border-radius:3px"><div style="width:62%;height:100%;background:#0e0e0e;border-radius:3px"></div></div></div>
+    </div>
+
+    <div style="background:#fff;border:1px solid rgba(0,0,0,.08);border-radius:6px;padding:18px">
+      <div style="display:flex;justify-content:space-between;align-items:flex-start"><div><div style="font-size:11px;color:rgba(0,0,0,.5);text-transform:uppercase;letter-spacing:.04em;font-weight:600">Indriya Realtors</div><div style="font-size:17px;font-weight:700;margin-top:2px">Villa Launch Shoot</div></div><span class="badge" style="background:#fde8cc;color:#8a5a12">● Client Review</span></div>
+      <div style="font-size:13px;color:rgba(0,0,0,.55);margin-top:10px">22 Jun 2026 · 8:00 AM–2:00 PM</div>
+      <div style="display:flex;align-items:center;gap:8px;margin-top:14px"><div class="avatar">S</div><span style="font-size:12px;color:rgba(0,0,0,.5)">Srindhi · updated 30m ago</span></div>
+      <div style="margin-top:14px"><div style="display:flex;justify-content:space-between;font-size:11px;color:rgba(0,0,0,.5);margin-bottom:4px"><span>Completion</span><span>88%</span></div><div style="height:5px;background:#eee;border-radius:3px"><div style="width:88%;height:100%;background:#0e0e0e;border-radius:3px"></div></div></div>
+    </div>
+
+    <div style="background:#fff;border:1px solid rgba(0,0,0,.08);border-radius:6px;padding:18px">
+      <div style="display:flex;justify-content:space-between;align-items:flex-start"><div><div style="font-size:11px;color:rgba(0,0,0,.5);text-transform:uppercase;letter-spacing:.04em;font-weight:600">Novara Living</div><div style="font-size:17px;font-weight:700;margin-top:2px">Rooftop Lifestyle Shoot</div></div><span class="badge" style="background:#d9f2e6;color:#12724a">✓ Approved</span></div>
+      <div style="font-size:13px;color:rgba(0,0,0,.55);margin-top:10px">10 Jun 2026 · 9:00 AM–1:00 PM</div>
+      <div style="display:flex;align-items:center;gap:8px;margin-top:14px"><div class="avatar">E</div><span style="font-size:12px;color:rgba(0,0,0,.5)">Ezhil · updated 1d ago</span></div>
+      <div style="margin-top:14px"><div style="display:flex;justify-content:space-between;font-size:11px;color:rgba(0,0,0,.5);margin-bottom:4px"><span>Completion</span><span>100%</span></div><div style="height:5px;background:#eee;border-radius:3px"><div style="width:100%;height:100%;background:#0e0e0e;border-radius:3px"></div></div></div>
+    </div>
+
+    <div style="background:#fff;border:1px solid rgba(0,0,0,.08);border-radius:6px;padding:18px">
+      <div style="display:flex;justify-content:space-between;align-items:flex-start"><div><div style="font-size:11px;color:rgba(0,0,0,.5);text-transform:uppercase;letter-spacing:.04em;font-weight:600">Kochi Marina</div><div style="font-size:17px;font-weight:700;margin-top:2px">Race Day Campaign</div></div><span class="badge" style="background:#e6e6e6;color:#333">■ Shoot Completed</span></div>
+      <div style="font-size:13px;color:rgba(0,0,0,.55);margin-top:10px">02 Jun 2026 · 6:00 AM–11:00 AM</div>
+      <div style="display:flex;align-items:center;gap:8px;margin-top:14px"><div class="avatar">A</div><span style="font-size:12px;color:rgba(0,0,0,.5)">Aakash · updated 3d ago</span></div>
+      <div style="margin-top:14px"><div style="display:flex;justify-content:space-between;font-size:11px;color:rgba(0,0,0,.5);margin-bottom:4px"><span>Completion</span><span>100%</span></div><div style="height:5px;background:#eee;border-radius:3px"><div style="width:100%;height:100%;background:#0e0e0e;border-radius:3px"></div></div></div>
+    </div>
+
+  </div>
+
+  <div style="background:#fff;padding:14px 32px;display:flex;align-items:center;gap:10px;border-top:1px solid rgba(0,0,0,.08)">
+    <a href="#" style="font-size:12px;color:rgba(0,0,0,.5);text-decoration:none">← Shoot Plans</a>
+    <div class="disp" style="font-size:14px;margin-left:8px">Villa Launch Shoot</div>
+    <span class="badge" style="background:#fde8cc;color:#8a5a12">● Client Review</span>
+    <div style="flex:1"></div>
+    <span style="font-size:12px;color:rgba(0,0,0,.45)">✓ Saved 2 min ago</span>
+    <span style="border:1px solid rgba(0,0,0,.2);border-radius:6px;padding:8px 14px;font-size:13px;font-weight:600">Save Draft</span>
+    <span style="border:1px solid rgba(0,0,0,.2);border-radius:6px;padding:8px 14px;font-size:13px;font-weight:600">Preview</span>
+    <span style="background:#0e0e0e;color:#fff;border-radius:6px;padding:8px 16px;font-size:13px;font-weight:600">Submit</span>
+  </div>
+
+  <div style="display:flex">
+    <div style="width:210px;background:#f7f7f5;padding:24px 16px;border-right:1px solid rgba(0,0,0,.08)">
+      <div style="display:flex;flex-direction:column;align-items:center;gap:6px;margin-bottom:20px">
+        <div style="width:64px;height:64px;border-radius:50%;background:conic-gradient(#0e0e0e 43%, #e4e2dd 0);display:flex;align-items:center;justify-content:center"><div style="width:48px;height:48px;border-radius:50%;background:#f7f7f5;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700">43%</div></div>
+        <span style="font-size:11px;color:rgba(0,0,0,.5)">complete</span>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:2px">
+        <div style="background:#0e0e0e;color:#fff;border-radius:5px;padding:9px 10px;font-size:13px;font-weight:600">1 · Shoot Details</div>
+        <div style="padding:9px 10px;font-size:13px;color:rgba(0,0,0,.65);display:flex;justify-content:space-between">2 · People &amp; Models<span style="color:#ff615f">●</span></div>
+        <div style="padding:9px 10px;font-size:13px;color:rgba(0,0,0,.65)">3 · Locations</div>
+        <div style="padding:9px 10px;font-size:13px;color:rgba(0,0,0,.4)">4 · Reels</div>
+        <div style="padding:9px 10px;font-size:13px;color:rgba(0,0,0,.4)">5 · Photos</div>
+        <div style="padding:9px 10px;font-size:13px;color:rgba(0,0,0,.4)">6 · Props</div>
+        <div style="padding:9px 10px;font-size:13px;color:rgba(0,0,0,.4)">7 · Review &amp; Approval</div>
+      </div>
+    </div>
+
+    <div style="flex:1;padding:28px 32px;background:#fff">
+      <div class="disp" style="font-size:22px;margin-bottom:18px">Shoot Details</div>
+      <label style="font-size:12px;font-weight:600;color:rgba(0,0,0,.6)">Shoot title *</label>
+      <div style="border:1px solid rgba(0,0,0,.15);border-radius:5px;padding:10px 12px;font-size:14px;margin:6px 0 16px">Villa Launch Shoot</div>
+      <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px;margin-bottom:16px">
+        <div><label style="font-size:12px;font-weight:600;color:rgba(0,0,0,.6)">Shoot date *</label><div style="border:1px solid rgba(0,0,0,.15);border-radius:5px;padding:10px 12px;font-size:14px;margin-top:6px">22 Jun 2026 📅</div></div>
+        <div><label style="font-size:12px;font-weight:600;color:rgba(0,0,0,.6)">Start time *</label><div style="border:1px solid rgba(0,0,0,.15);border-radius:5px;padding:10px 12px;font-size:14px;margin-top:6px">8:00 AM</div></div>
+        <div><label style="font-size:12px;font-weight:600;color:rgba(0,0,0,.6)">End time *</label><div style="border:1px solid rgba(0,0,0,.15);border-radius:5px;padding:10px 12px;font-size:14px;margin-top:6px">2:00 PM</div></div>
+      </div>
+      <label style="font-size:12px;font-weight:600;color:rgba(0,0,0,.6)">Brand *</label>
+      <div style="border:1px solid rgba(0,0,0,.15);border-radius:5px;padding:10px 12px;font-size:14px;margin:6px 0 16px;display:flex;justify-content:space-between">Indriya Realtors <span style="color:rgba(0,0,0,.4)">⌄</span></div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:16px">
+        <div><label style="font-size:12px;font-weight:600;color:rgba(0,0,0,.6)">Freelancer</label><div style="border:1px solid rgba(0,0,0,.15);border-radius:5px;padding:7px 10px;font-size:14px;margin-top:6px;display:flex;align-items:center;gap:8px"><div class="avatar" style="width:20px;height:20px;font-size:10px">A</div>Ananth</div></div>
+        <div><label style="font-size:12px;font-weight:600;color:rgba(0,0,0,.6)">Director</label><div style="border:1px solid rgba(0,0,0,.15);border-radius:5px;padding:7px 10px;font-size:14px;margin-top:6px;display:flex;align-items:center;gap:8px"><div class="avatar" style="width:20px;height:20px;font-size:10px">E</div>Ezhil</div></div>
+      </div>
+      <label style="font-size:12px;font-weight:600;color:rgba(0,0,0,.6);display:block;margin-bottom:8px">Client notified about shoot and timings?</label>
+      <div style="display:flex;gap:8px;margin-bottom:20px"><span style="background:#0e0e0e;color:#fff;border-radius:5px;padding:7px 18px;font-size:13px;font-weight:600">Yes</span><span style="border:1px solid rgba(0,0,0,.2);border-radius:5px;padding:7px 18px;font-size:13px;font-weight:600">No</span></div>
+      <div style="border:1px solid rgba(0,0,0,.1);border-radius:6px;padding:16px">
+        <div style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.03em;color:rgba(0,0,0,.5);margin-bottom:10px">Calendar Approval</div>
+        <div style="display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1px solid rgba(0,0,0,.06)"><span style="font-size:13px;font-weight:600">Internal approval</span><span class="badge" style="background:#d9f2e6;color:#12724a">✓ Approved · Ezhil, 20 Jun</span></div>
+        <div style="display:flex;justify-content:space-between;align-items:center;padding:8px 0"><span style="font-size:13px;font-weight:600">Client approval</span><span class="badge" style="background:#fde8cc;color:#8a5a12">⏱ Pending</span></div>
+      </div>
+    </div>
+
+    <div style="width:260px;background:#f7f7f5;padding:24px;border-left:1px solid rgba(0,0,0,.08)">
+      <div style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.03em;color:rgba(0,0,0,.5);margin-bottom:14px">At a glance</div>
+      <div style="display:flex;flex-direction:column;gap:12px;font-size:13px">
+        <div style="display:flex;justify-content:space-between"><span style="color:rgba(0,0,0,.5)">Brand</span><span style="font-weight:600">Indriya Realtors</span></div>
+        <div style="display:flex;justify-content:space-between"><span style="color:rgba(0,0,0,.5)">Date</span><span style="font-weight:600">22 Jun 2026</span></div>
+        <div style="display:flex;justify-content:space-between"><span style="color:rgba(0,0,0,.5)">Models</span><span style="font-weight:600">3 added</span></div>
+        <div style="display:flex;justify-content:space-between"><span style="color:rgba(0,0,0,.5)">Locations</span><span style="font-weight:600">2 added</span></div>
+      </div>
+      <div style="margin-top:18px;background:#fde8cc;color:#8a5a12;border-radius:5px;padding:10px 12px;font-size:12px">⚠ People &amp; Models step has 1 missing field</div>
+    </div>
+  </div>
+
+</div>
+</div>
+
+<div class="dv-opt" id="1b">
+<div class="dv-olabel"><a class="dv-oid" href="#1b">1b</a>Dense list dashboard · full-width form shell, no side rail</div>
+<div class="dv-card" style="width:1180px">
+
+  <div style="background:#0e0e0e;padding:18px 32px;display:flex;align-items:center;gap:24px">
+    <div class="disp" style="color:#f3f2ef;font-size:16px;letter-spacing:.12em">RUSH REPUBLIC</div>
+    <div style="width:1px;height:20px;background:#f3f2ef1a"></div>
+    <div style="color:#f3f2ef;font-size:19px;font-weight:600;flex:1">Shoot Plans</div>
+    <div style="background:#1d1d1f;border-radius:6px;padding:9px 14px;color:#f3f2ef99;font-size:13px;width:220px">Search shoot plans…</div>
+    <div style="background:#f3f2ef;color:#0e0e0e;border-radius:6px;padding:9px 16px;font-size:13px;font-weight:600;white-space:nowrap">+ New Shoot Plan</div>
+  </div>
+
+  <div style="background:#f7f7f5;padding:14px 32px;display:flex;gap:26px;border-bottom:1px solid rgba(0,0,0,.08)">
+    <span style="font-size:13px;font-weight:700;border-bottom:2px solid #0e0e0e;padding-bottom:12px">All 12</span>
+    <span style="font-size:13px;color:rgba(0,0,0,.55)">Draft 4</span>
+    <span style="font-size:13px;color:rgba(0,0,0,.55)">Internal Review 2</span>
+    <span style="font-size:13px;color:rgba(0,0,0,.55)">Client Review 2</span>
+    <span style="font-size:13px;color:rgba(0,0,0,.55)">Approved 3</span>
+    <span style="font-size:13px;color:rgba(0,0,0,.55)">Shoot Completed 1</span>
+  </div>
+
+  <div style="background:#fff;padding:0 32px">
+    <div style="display:grid;grid-template-columns:2.2fr 1fr 1fr 1fr 1fr 1fr;gap:8px;padding:12px 0;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.03em;color:rgba(0,0,0,.4);border-bottom:1px solid rgba(0,0,0,.08)">
+      <span>Shoot / Brand</span><span>Date</span><span>Owner</span><span>Team</span><span>Complete</span><span>Status</span>
+    </div>
+    <div style="display:grid;grid-template-columns:2.2fr 1fr 1fr 1fr 1fr 1fr;gap:8px;align-items:center;padding:14px 0;border-bottom:1px solid rgba(0,0,0,.06);font-size:13px">
+      <span><b>Monsoon Campaign Reel</b><br><span style="color:rgba(0,0,0,.5);font-size:12px">Indriya Realtors</span></span><span>16 Jun</span><span style="display:flex;align-items:center;gap:6px"><div class="avatar" style="width:20px;height:20px;font-size:10px">A</div>Ananth</span><span style="display:flex;gap:-4px"><div class="avatar" style="width:20px;height:20px;font-size:10px">S</div></span><span>62%</span><span class="badge" style="background:#f2f2f0;color:#5a5a58">Draft</span>
+    </div>
+    <div style="display:grid;grid-template-columns:2.2fr 1fr 1fr 1fr 1fr 1fr;gap:8px;align-items:center;padding:14px 0;border-bottom:1px solid rgba(0,0,0,.06);font-size:13px">
+      <span><b>Villa Launch Shoot</b><br><span style="color:rgba(0,0,0,.5);font-size:12px">Indriya Realtors</span></span><span>22 Jun</span><span style="display:flex;align-items:center;gap:6px"><div class="avatar" style="width:20px;height:20px;font-size:10px">S</div>Srindhi</span><span><div class="avatar" style="width:20px;height:20px;font-size:10px">E</div></span><span>88%</span><span class="badge" style="background:#fde8cc;color:#8a5a12">Client Review</span>
+    </div>
+    <div style="display:grid;grid-template-columns:2.2fr 1fr 1fr 1fr 1fr 1fr;gap:8px;align-items:center;padding:14px 0;border-bottom:1px solid rgba(0,0,0,.06);font-size:13px">
+      <span><b>Rooftop Lifestyle Shoot</b><br><span style="color:rgba(0,0,0,.5);font-size:12px">Novara Living</span></span><span>10 Jun</span><span style="display:flex;align-items:center;gap:6px"><div class="avatar" style="width:20px;height:20px;font-size:10px">E</div>Ezhil</span><span><div class="avatar" style="width:20px;height:20px;font-size:10px">A</div></span><span>100%</span><span class="badge" style="background:#d9f2e6;color:#12724a">Approved</span>
+    </div>
+    <div style="display:grid;grid-template-columns:2.2fr 1fr 1fr 1fr 1fr 1fr;gap:8px;align-items:center;padding:14px 0;font-size:13px">
+      <span><b>Race Day Campaign</b><br><span style="color:rgba(0,0,0,.5);font-size:12px">Kochi Marina</span></span><span>02 Jun</span><span style="display:flex;align-items:center;gap:6px"><div class="avatar" style="width:20px;height:20px;font-size:10px">A</div>Aakash</span><span><div class="avatar" style="width:20px;height:20px;font-size:10px">S</div></span><span>100%</span><span class="badge" style="background:#e6e6e6;color:#333">Completed</span>
+    </div>
+  </div>
+
+  <div style="background:#fff;padding:14px 32px;display:flex;align-items:center;gap:10px;border-top:8px solid #f7f7f5">
+    <a href="#" style="font-size:12px;color:rgba(0,0,0,.5);text-decoration:none">← Shoot Plans</a>
+    <div class="disp" style="font-size:14px;margin-left:8px">Villa Launch Shoot</div>
+    <span class="badge" style="background:#fde8cc;color:#8a5a12">● Client Review</span>
+    <div style="flex:1"></div>
+    <span style="font-size:12px;color:rgba(0,0,0,.45)">✓ Saved 2 min ago</span>
+    <span style="border:1px solid rgba(0,0,0,.2);border-radius:6px;padding:8px 14px;font-size:13px;font-weight:600">Save Draft</span>
+    <span style="background:#0e0e0e;color:#fff;border-radius:6px;padding:8px 16px;font-size:13px;font-weight:600">Submit</span>
+  </div>
+
+  <div style="display:flex">
+    <div style="width:190px;background:#f7f7f5;padding:20px 12px;border-right:1px solid rgba(0,0,0,.08)">
+      <div style="font-size:12px;font-weight:700;margin-bottom:12px;padding:0 8px">43% complete</div>
+      <div style="height:4px;background:#e4e2dd;border-radius:2px;margin:0 8px 18px"><div style="width:43%;height:100%;background:#0e0e0e;border-radius:2px"></div></div>
+      <div style="display:flex;flex-direction:column;gap:2px">
+        <div style="background:#0e0e0e;color:#fff;border-radius:5px;padding:8px 8px;font-size:12.5px;font-weight:600">1 · Shoot Details</div>
+        <div style="padding:8px 8px;font-size:12.5px;color:rgba(0,0,0,.65);display:flex;justify-content:space-between">2 · People &amp; Models<span style="color:#ff615f">●</span></div>
+        <div style="padding:8px 8px;font-size:12.5px;color:rgba(0,0,0,.65)">3 · Locations</div>
+        <div style="padding:8px 8px;font-size:12.5px;color:rgba(0,0,0,.4)">4 · Reels</div>
+        <div style="padding:8px 8px;font-size:12.5px;color:rgba(0,0,0,.4)">5 · Photos</div>
+        <div style="padding:8px 8px;font-size:12.5px;color:rgba(0,0,0,.4)">6 · Props</div>
+        <div style="padding:8px 8px;font-size:12.5px;color:rgba(0,0,0,.4)">7 · Review &amp; Approval</div>
+      </div>
+    </div>
+
+    <div style="flex:1;padding:28px 36px;background:#fff">
+      <div class="disp" style="font-size:22px;margin-bottom:18px">Shoot Details</div>
+      <div style="display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:14px;margin-bottom:16px">
+        <div><label style="font-size:12px;font-weight:600;color:rgba(0,0,0,.6)">Shoot title *</label><div style="border:1px solid rgba(0,0,0,.15);border-radius:5px;padding:10px 12px;font-size:14px;margin-top:6px">Villa Launch Shoot</div></div>
+        <div><label style="font-size:12px;font-weight:600;color:rgba(0,0,0,.6)">Shoot date *</label><div style="border:1px solid rgba(0,0,0,.15);border-radius:5px;padding:10px 12px;font-size:14px;margin-top:6px">22 Jun 2026 📅</div></div>
+        <div><label style="font-size:12px;font-weight:600;color:rgba(0,0,0,.6)">Start *</label><div style="border:1px solid rgba(0,0,0,.15);border-radius:5px;padding:10px 12px;font-size:14px;margin-top:6px">8:00 AM</div></div>
+        <div><label style="font-size:12px;font-weight:600;color:rgba(0,0,0,.6)">End *</label><div style="border:1px solid rgba(0,0,0,.15);border-radius:5px;padding:10px 12px;font-size:14px;margin-top:6px">2:00 PM</div></div>
+      </div>
+      <div style="display:grid;grid-template-columns:1fr 1fr 1fr 1fr 1fr;gap:12px;margin-bottom:20px">
+        <div><label style="font-size:12px;font-weight:600;color:rgba(0,0,0,.6)">Brand *</label><div style="border:1px solid rgba(0,0,0,.15);border-radius:5px;padding:9px 10px;font-size:13px;margin-top:6px">Indriya Realtors ⌄</div></div>
+        <div><label style="font-size:12px;font-weight:600;color:rgba(0,0,0,.6)">Freelancer</label><div style="border:1px solid rgba(0,0,0,.15);border-radius:5px;padding:6px 8px;font-size:13px;margin-top:6px;display:flex;align-items:center;gap:6px"><div class="avatar" style="width:18px;height:18px;font-size:9px">A</div>Ananth</div></div>
+        <div><label style="font-size:12px;font-weight:600;color:rgba(0,0,0,.6)">Social Media</label><div style="border:1px solid rgba(0,0,0,.15);border-radius:5px;padding:6px 8px;font-size:13px;margin-top:6px;display:flex;align-items:center;gap:6px"><div class="avatar" style="width:18px;height:18px;font-size:9px">A</div>Aakash</div></div>
+        <div><label style="font-size:12px;font-weight:600;color:rgba(0,0,0,.6)">Client Service</label><div style="border:1px solid rgba(0,0,0,.15);border-radius:5px;padding:6px 8px;font-size:13px;margin-top:6px;display:flex;align-items:center;gap:6px"><div class="avatar" style="width:18px;height:18px;font-size:9px">S</div>Srindhi</div></div>
+        <div><label style="font-size:12px;font-weight:600;color:rgba(0,0,0,.6)">Director</label><div style="border:1px solid rgba(0,0,0,.15);border-radius:5px;padding:6px 8px;font-size:13px;margin-top:6px;display:flex;align-items:center;gap:6px"><div class="avatar" style="width:18px;height:18px;font-size:9px">E</div>Ezhil</div></div>
+      </div>
+      <label style="font-size:12px;font-weight:600;color:rgba(0,0,0,.6);display:block;margin-bottom:8px">Client notified about shoot and timings?</label>
+      <div style="display:flex;gap:8px;margin-bottom:20px"><span style="background:#0e0e0e;color:#fff;border-radius:5px;padding:7px 18px;font-size:13px;font-weight:600">Yes</span><span style="border:1px solid rgba(0,0,0,.2);border-radius:5px;padding:7px 18px;font-size:13px;font-weight:600">No</span></div>
+      <div style="border:1px solid rgba(0,0,0,.1);border-radius:6px;padding:16px;display:flex;gap:28px">
+        <div style="flex:1"><div style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.03em;color:rgba(0,0,0,.5);margin-bottom:8px">Internal approval</div><span class="badge" style="background:#d9f2e6;color:#12724a">✓ Approved · Ezhil, 20 Jun</span></div>
+        <div style="width:1px;background:rgba(0,0,0,.08)"></div>
+        <div style="flex:1"><div style="font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.03em;color:rgba(0,0,0,.5);margin-bottom:8px">Client approval</div><span class="badge" style="background:#fde8cc;color:#8a5a12">⏱ Pending</span></div>
+      </div>
+    </div>
+  </div>
+
+</div>
+</div>
+
+</div>
+<p class="dv-next">Try next: "build out <a class="dv-oid" href="#1a">1a</a> fully into an interactive prototype" · "combine the dashboard table from <a class="dv-oid" href="#1b">1b</a> with the form shell from <a class="dv-oid" href="#1a">1a</a>" · "make cards in <a class="dv-oid" href="#1a">1a</a> larger with image previews"</p>
+</section>
+
+</x-dc>
+</body>
+</html>
